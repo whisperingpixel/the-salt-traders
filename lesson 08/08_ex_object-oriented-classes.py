@@ -106,6 +106,7 @@ if __name__ == "__main__":
         markets = {}
 
         def __init__(self):
+            super().__init__()
             for mine in config["mines"]:
                 pass
                 # TODO: Initialise the mine.
