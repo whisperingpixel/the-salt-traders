@@ -67,7 +67,7 @@ stock = {
 #       to alter the behaviour (command-line arguments).
 
 try:
-    with open(args.config, 'r') as f:
+    with open("config.yml", 'r') as f:
         config = yaml.safe_load(f)
 except FileNotFoundError:
     print("File doesn't exist")
