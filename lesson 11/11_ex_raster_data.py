@@ -70,10 +70,13 @@ try:
         config = yaml.safe_load(f)
 except FileNotFoundError:
     print("File doesn't exist")
+    sys.exit(1)
 except PermissionError:
     print("No read access")
+    sys.exit(1)
 except OSError as e:
     print(f"OS error: {e}")
+    sys.exit(1)
 
 ###############################################################################
 #
